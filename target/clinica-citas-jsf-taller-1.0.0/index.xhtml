@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html
+  xmlns="http://www.w3.org/1999/xhtml"
+  xmlns:h="http://xmlns.jcp.org/jsf/html">
+
+<h:head>
+  <title>Clínica UTS — Inicio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+  <style>
+    /* Hero con degradado */
+    .hero {
+      background: linear-gradient(135deg,#0d6efd, #6610f2);
+      color: #fff;
+      padding: 4.5rem 0 3.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after{
+      content:"";
+      position:absolute; inset:0;
+      background: radial-gradient(1000px 300px at -10% -30%, rgba(255,255,255,.18), transparent 60%),
+                  radial-gradient(800px 300px at 120% 130%, rgba(255,255,255,.12), transparent 60%);
+      pointer-events:none;
+    }
+    .brand-badge{
+      display:inline-block; padding:.25rem .6rem; border:1px solid rgba(255,255,255,.6);
+      border-radius:999px; font-size:.8rem; letter-spacing:.3px; opacity:.9;
+    }
+    .card-cta{ border:0; border-radius:1rem; box-shadow:0 20px 50px rgba(13,110,253,.18); }
+    .tick { color:#198754; }
+    .mini { color:#6c757d; font-size:.95rem; }
+    footer { border-top:1px solid #e9ecef; }
+  </style>
+</h:head>
+
+<h:body class="bg-light">
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background:#0b5ed7">
+    <div class="container">
+      <span class="navbar-brand fw-semibold">Clínica UTS</span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container text-center">
+      <span class="brand-badge mb-3">Sistema de Citas</span>
+      <h1 class="display-6 fw-bold mt-2">Agenda tu consulta en minutos</h1>
+      <p class="lead mt-2 mb-0" style="opacity:.9">
+        Elige médico, fecha y hora. Confirmación inmediata y precio claro.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTENIDO -->
+  <main class="container" style="margin-top:-2.2rem;">
+    <div class="row g-4 justify-content-center">
+      <div class="col-lg-7">
+        <div class="card card-cta p-4 p-md-5">
+          <div class="d-flex align-items-start gap-3">
+            <div class="rounded-circle d-inline-flex align-items-center justify-content-center"
+                 style="width:56px;height:56px;background:#e7f1ff;color:#0d6efd;font-weight:800;">
+              🗓️
+            </div>
+            <div class="flex-grow-1">
+              <h3 class="h4 mb-2">Reservar una cita</h3>
+              <p class="mini mb-3">
+                Ingresa y agenda en el horario que más te convenga. Si el turno está ocupado,
+                te avisamos al instante para que elijas otro.
+              </p>
+              <h:link outcome="reservar.xhtml" styleClass="btn btn-primary btn-lg px-4">
+                Reservar ahora
+              </h:link>
+            </div>
+          </div>
+
+          <hr class="my-4"/>
+
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div class="d-flex align-items-start gap-2">
+                <span class="tick">✔</span>
+                <div>
+                  <div class="fw-semibold">Médicos verificados</div>
+                  <div class="mini">General y especialista</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="d-flex align-items-start gap-2">
+                <span class="tick">✔</span>
+                <div>
+                  <div class="fw-semibold">Horarios en tiempo real</div>
+                  <div class="mini">Sin choques de agenda</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="d-flex align-items-start gap-2">
+                <span class="tick">✔</span>
+                <div>
+                  <div class="fw-semibold">Confirmación inmediata</div>
+                  <div class="mini">Precio visible al confirmar</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white py-4 mt-5">
+    <div class="container text-center mini">
+      Proyecto académico — Angely Tatiana Osorio Sánchez · UTS
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</h:body>
+</html>

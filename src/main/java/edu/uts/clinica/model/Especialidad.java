@@ -1,0 +1,1 @@
+package edu.uts.clinica.model; public enum Especialidad { GENERAL, ESPECIALISTA }
