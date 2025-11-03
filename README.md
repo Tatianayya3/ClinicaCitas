@@ -218,19 +218,15 @@ Estudiante de Programación — UTS Bucaramanga
 ---
 
 ## 🏠 Pantalla de Inicio
-
-![Pantalla de inicio](C:\Users\atoso\OneDrive%20-%20Unidades%20Tecnológicas%20de%20Santander\Documentos\NetBeansProjects\ClinicaCitas\images\index.png.png)
+![Pantalla de inicio](images/index.png)
 
 ## 📅 Reserva de Cita
-
-![Formulario de reserva](C:\Users\atoso\OneDrive%20-%20Unidades%20Tecnológicas%20de%20Santander\Documentos\NetBeansProjects\ClinicaCitas\images\reservar.png.png)
+![Formulario de reserva](images/reservar.png)
 
 ## ✅ Confirmación de Cita
+![Confirmación exitosa](images/confirmacion.png)
 
-![Confirmación exitosa](C:\Users\atoso\OneDrive%20-%20Unidades%20Tecnológicas%20de%20Santander\Documentos\NetBeansProjects\ClinicaCitas\images\confirmacion.png.png)
-
-### ⚠️ Ejemplo de error de validación
-
+## ⚠️ Ejemplo de error de validación
 Al intentar reservar una cita en un horario ocupado, el sistema muestra el mensaje:
+![Error de horario no disponible](images/errorhorario.png)
 
-![Error de horario no disponible](C:\Users\atoso\OneDrive%20-%20Unidades%20Tecnológicas%20de%20Santander\Documentos\NetBeansProjects\ClinicaCitas\images\errorhorario.png.png)
